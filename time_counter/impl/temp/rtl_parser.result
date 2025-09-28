@@ -1,0 +1,228 @@
+[
+ {
+  "InstFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_openldi.v",
+  "InstLine" : 5,
+  "InstName" : "svo_openldi",
+  "ModuleFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_openldi.v",
+  "ModuleLine" : 5,
+  "ModuleName" : "svo_openldi"
+ },
+ {
+  "InstFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_term.v",
+  "InstLine" : 4,
+  "InstName" : "svo_term",
+  "ModuleFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_term.v",
+  "ModuleLine" : 4,
+  "ModuleName" : "svo_term"
+ },
+ {
+  "InstFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_utils.v",
+  "InstLine" : 152,
+  "InstName" : "svo_dim",
+  "ModuleFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_utils.v",
+  "ModuleLine" : 152,
+  "ModuleName" : "svo_dim",
+  "SubInsts" : [
+   {
+    "InstFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_utils.v",
+    "InstLine" : 193,
+    "InstName" : "svo_axis_pipe",
+    "ModuleFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_utils.v",
+    "ModuleLine" : 5,
+    "ModuleName" : "svo_axis_pipe"
+   }
+  ]
+ },
+ {
+  "InstFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_utils.v",
+  "InstLine" : 224,
+  "InstName" : "svo_overlay",
+  "ModuleFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_utils.v",
+  "ModuleLine" : 224,
+  "ModuleName" : "svo_overlay",
+  "SubInsts" : [
+   {
+    "InstFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_utils.v",
+    "InstLine" : 281,
+    "InstName" : "svo_buf_in",
+    "ModuleFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_utils.v",
+    "ModuleLine" : 75,
+    "ModuleName" : "svo_buf",
+    "SubInsts" : [
+     {
+      "InstFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_utils.v",
+      "InstLine" : 119,
+      "InstName" : "svo_axis_pipe",
+      "ModuleFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_utils.v",
+      "ModuleLine" : 5,
+      "ModuleName" : "svo_axis_pipe"
+     }
+    ]
+   },
+   {
+    "InstFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_utils.v",
+    "InstLine" : 295,
+    "InstName" : "svo_buf_over",
+    "ModuleFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_utils.v",
+    "ModuleLine" : 75,
+    "ModuleName" : "svo_buf",
+    "SubInsts" : [
+     {
+      "InstFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_utils.v",
+      "InstLine" : 119,
+      "InstName" : "svo_axis_pipe",
+      "ModuleFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_utils.v",
+      "ModuleLine" : 5,
+      "ModuleName" : "svo_axis_pipe"
+     }
+    ]
+   },
+   {
+    "InstFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_utils.v",
+    "InstLine" : 309,
+    "InstName" : "svo_buf_out",
+    "ModuleFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_utils.v",
+    "ModuleLine" : 75,
+    "ModuleName" : "svo_buf",
+    "SubInsts" : [
+     {
+      "InstFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_utils.v",
+      "InstLine" : 119,
+      "InstName" : "svo_axis_pipe",
+      "ModuleFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_utils.v",
+      "ModuleLine" : 5,
+      "ModuleName" : "svo_axis_pipe"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "InstFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_utils.v",
+  "InstLine" : 333,
+  "InstName" : "svo_rect",
+  "ModuleFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_utils.v",
+  "ModuleLine" : 333,
+  "ModuleName" : "svo_rect"
+ },
+ {
+  "InstFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_vdma.v",
+  "InstLine" : 4,
+  "InstName" : "svo_vdma",
+  "ModuleFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_vdma.v",
+  "ModuleLine" : 4,
+  "ModuleName" : "svo_vdma",
+  "SubInsts" : [
+   {
+    "InstFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_vdma.v",
+    "InstLine" : 236,
+    "InstName" : "fifo",
+    "ModuleFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_vdma.v",
+    "ModuleLine" : 325,
+    "ModuleName" : "svo_vdma_crossclock_fifo"
+   }
+  ]
+ },
+ {
+  "InstFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/top.v",
+  "InstLine" : 2,
+  "InstName" : "top",
+  "ModuleFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/top.v",
+  "ModuleLine" : 2,
+  "ModuleName" : "top",
+  "SubInsts" : [
+   {
+    "InstFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/top.v",
+    "InstLine" : 22,
+    "InstName" : "Gowin_PLLVR_inst",
+    "ModuleFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/gowin_pllvr/gowin_pllvr.v",
+    "ModuleLine" : 9,
+    "ModuleName" : "Gowin_PLLVR"
+   },
+   {
+    "InstFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/top.v",
+    "InstLine" : 31,
+    "InstName" : "u_div_5",
+    "ModuleFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/gowin_clkdiv/gowin_clkdiv.v",
+    "ModuleLine" : 9,
+    "ModuleName" : "Gowin_CLKDIV"
+   },
+   {
+    "InstFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/top.v",
+    "InstLine" : 40,
+    "InstName" : "u_Reset_Sync",
+    "ModuleFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/top.v",
+    "ModuleLine" : 76,
+    "ModuleName" : "Reset_Sync"
+   },
+   {
+    "InstFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/top.v",
+    "InstLine" : 59,
+    "InstName" : "svo_hdmi_inst",
+    "ModuleFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/svo_hdmi.v",
+    "ModuleLine" : 4,
+    "ModuleName" : "svo_hdmi",
+    "SubInsts" : [
+     {
+      "InstFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/svo_hdmi.v",
+      "InstLine" : 56,
+      "InstName" : "svo_tcard",
+      "ModuleFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_tcard.v",
+      "ModuleLine" : 4,
+      "ModuleName" : "svo_tcard",
+      "SubInsts" : [
+       {
+        "InstFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_tcard.v",
+        "InstLine" : 20,
+        "InstName" : "rtc_inst",
+        "ModuleFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/clock_rst.v",
+        "ModuleLine" : 1,
+        "ModuleName" : "clock_rtc"
+       },
+       {
+        "InstFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_tcard.v",
+        "InstLine" : 35,
+        "InstName" : "font_inst",
+        "ModuleFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/font_rom.v",
+        "ModuleLine" : 1,
+        "ModuleName" : "font_rom"
+       }
+      ]
+     },
+     {
+      "InstFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/svo_hdmi.v",
+      "InstLine" : 66,
+      "InstName" : "svo_enc",
+      "ModuleFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_enc.v",
+      "ModuleLine" : 4,
+      "ModuleName" : "svo_enc"
+     },
+     {
+      "InstFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/svo_hdmi.v",
+      "InstLine" : 83,
+      "InstName" : "svo_tmds_0",
+      "ModuleFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_tmds.v",
+      "ModuleLine" : 4,
+      "ModuleName" : "svo_tmds"
+     },
+     {
+      "InstFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/svo_hdmi.v",
+      "InstLine" : 93,
+      "InstName" : "svo_tmds_1",
+      "ModuleFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_tmds.v",
+      "ModuleLine" : 4,
+      "ModuleName" : "svo_tmds"
+     },
+     {
+      "InstFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/svo_hdmi.v",
+      "InstLine" : 103,
+      "InstName" : "svo_tmds_2",
+      "ModuleFile" : "E:/NghieuLuan/125/THLTN/time_counter/src/hdmi/svo_tmds.v",
+      "ModuleLine" : 4,
+      "ModuleName" : "svo_tmds"
+     }
+    ]
+   }
+  ]
+ }
+]

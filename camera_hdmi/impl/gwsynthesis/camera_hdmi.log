@@ -1,0 +1,84 @@
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file 'E:\NghieuLuan\125\THLTN\camera_hdmi\src\dvi_tx\dvi_tx.v'
+Analyzing Verilog file 'E:\NghieuLuan\125\THLTN\camera_hdmi\src\gowin_pllvr\GW_PLLVR.v'
+Analyzing Verilog file 'E:\NghieuLuan\125\THLTN\camera_hdmi\src\gowin_pllvr\TMDS_PLLVR.v'
+Analyzing Verilog file 'E:\NghieuLuan\125\THLTN\camera_hdmi\src\hyperram_memory_interface\hyperram_memory_interface.v'
+Analyzing Verilog file 'E:\NghieuLuan\125\THLTN\camera_hdmi\src\isp.v'
+Analyzing Verilog file 'E:\NghieuLuan\125\THLTN\camera_hdmi\src\ov2640\I2C_Interface.v'
+Analyzing Verilog file 'E:\NghieuLuan\125\THLTN\camera_hdmi\src\ov2640\OV2640_Controller.v'
+Analyzing Verilog file 'E:\NghieuLuan\125\THLTN\camera_hdmi\src\ov2640\OV2640_Registers.v'
+Analyzing Verilog file 'E:\NghieuLuan\125\THLTN\camera_hdmi\src\syn_code\syn_gen.v'
+Analyzing Verilog file 'E:\NghieuLuan\125\THLTN\camera_hdmi\src\testpattern.v'
+Analyzing Verilog file 'E:\NghieuLuan\125\THLTN\camera_hdmi\src\video_frame_buffer\video_frame_buffer.v'
+Analyzing Verilog file 'E:\NghieuLuan\125\THLTN\camera_hdmi\src\video_top.v'
+Undeclared symbol 'sys_resetn', assumed default net type 'wire'("E:\NghieuLuan\125\THLTN\camera_hdmi\src\video_top.v":118)
+Undeclared symbol 'key_flag', assumed default net type 'wire'("E:\NghieuLuan\125\THLTN\camera_hdmi\src\video_top.v":230)
+WARN  (EX3792) : Literal value 'hfffffff truncated to fit in 24 bits("E:\NghieuLuan\125\THLTN\camera_hdmi\src\video_top.v":342)
+WARN  (EX3628) : Redeclaration of ANSI port 'key_flag' is not allowed("E:\NghieuLuan\125\THLTN\camera_hdmi\src\video_top.v":423)
+WARN  (EX3012) : Empty statement in sequential block("E:\NghieuLuan\125\THLTN\camera_hdmi\src\video_top.v":431)
+WARN  (EX3012) : Empty statement in sequential block("E:\NghieuLuan\125\THLTN\camera_hdmi\src\video_top.v":434)
+WARN  (EX3801) : Parameter 'count_ms' becomes localparam in 'key_flag' with formal parameter declaration list("E:\NghieuLuan\125\THLTN\camera_hdmi\src\video_top.v":408)
+WARN  (EX3801) : Parameter 'count_20ms' becomes localparam in 'key_flag' with formal parameter declaration list("E:\NghieuLuan\125\THLTN\camera_hdmi\src\video_top.v":410)
+WARN  (EX3801) : Parameter 'count_500ms' becomes localparam in 'key_flag' with formal parameter declaration list("E:\NghieuLuan\125\THLTN\camera_hdmi\src\video_top.v":411)
+Compiling module 'video_top'("E:\NghieuLuan\125\THLTN\camera_hdmi\src\video_top.v":1)
+Compiling module 'testpattern'("E:\NghieuLuan\125\THLTN\camera_hdmi\src\testpattern.v":17)
+WARN  (EX3670) : Actual bit length 16 differs from formal bit length 12 for port 'I_h_total'("E:\NghieuLuan\125\THLTN\camera_hdmi\src\video_top.v":123)
+WARN  (EX3670) : Actual bit length 16 differs from formal bit length 12 for port 'I_h_sync'("E:\NghieuLuan\125\THLTN\camera_hdmi\src\video_top.v":124)
+WARN  (EX3670) : Actual bit length 16 differs from formal bit length 12 for port 'I_h_bporch'("E:\NghieuLuan\125\THLTN\camera_hdmi\src\video_top.v":125)
+WARN  (EX3670) : Actual bit length 16 differs from formal bit length 12 for port 'I_h_res'("E:\NghieuLuan\125\THLTN\camera_hdmi\src\video_top.v":126)
+WARN  (EX3670) : Actual bit length 16 differs from formal bit length 12 for port 'I_v_total'("E:\NghieuLuan\125\THLTN\camera_hdmi\src\video_top.v":127)
+WARN  (EX3670) : Actual bit length 16 differs from formal bit length 12 for port 'I_v_sync'("E:\NghieuLuan\125\THLTN\camera_hdmi\src\video_top.v":128)
+WARN  (EX3670) : Actual bit length 16 differs from formal bit length 12 for port 'I_v_bporch'("E:\NghieuLuan\125\THLTN\camera_hdmi\src\video_top.v":129)
+WARN  (EX3670) : Actual bit length 16 differs from formal bit length 12 for port 'I_v_res'("E:\NghieuLuan\125\THLTN\camera_hdmi\src\video_top.v":130)
+WARN  (EX3791) : Expression size 11 truncated to fit in target size 10("E:\NghieuLuan\125\THLTN\camera_hdmi\src\video_top.v":153)
+Compiling module 'Reset_Sync'("E:\NghieuLuan\125\THLTN\camera_hdmi\src\video_top.v":381)
+Compiling module 'OV2640_Controller'("E:\NghieuLuan\125\THLTN\camera_hdmi\src\ov2640\OV2640_Controller.v":1)
+Compiling module 'OV2640_Registers'("E:\NghieuLuan\125\THLTN\camera_hdmi\src\ov2640\OV2640_Registers.v":7)
+WARN  (EX3780) : Using initial value of 'registers' since it is never assigned("E:\NghieuLuan\125\THLTN\camera_hdmi\src\ov2640\OV2640_Registers.v":73)
+WARN  (EX3791) : Expression size 11 truncated to fit in target size 10("E:\NghieuLuan\125\THLTN\camera_hdmi\src\ov2640\OV2640_Registers.v":81)
+Compiling module 'I2C_Interface(SID=8'h60)'("E:\NghieuLuan\125\THLTN\camera_hdmi\src\ov2640\I2C_Interface.v":14)
+WARN  (EX3791) : Expression size 9 truncated to fit in target size 8("E:\NghieuLuan\125\THLTN\camera_hdmi\src\ov2640\I2C_Interface.v":81)
+WARN  (EX3791) : Expression size 9 truncated to fit in target size 8("E:\NghieuLuan\125\THLTN\camera_hdmi\src\ov2640\I2C_Interface.v":166)
+Compiling module 'isp'("E:\NghieuLuan\125\THLTN\camera_hdmi\src\isp.v":8)
+Compiling module 'Gowin_pSRAM_Line_Buffer'("E:\NghieuLuan\125\THLTN\camera_hdmi\src\isp.v":166)
+Extracting RAM for identifier 'mem'("E:\NghieuLuan\125\THLTN\camera_hdmi\src\isp.v":174)
+WARN  (EX3791) : Expression size 12 truncated to fit in target size 11("E:\NghieuLuan\125\THLTN\camera_hdmi\src\isp.v":83)
+WARN  (EX3791) : Expression size 11 truncated to fit in target size 10("E:\NghieuLuan\125\THLTN\camera_hdmi\src\isp.v":93)
+Compiling module 'key_flag'("E:\NghieuLuan\125\THLTN\camera_hdmi\src\video_top.v":398)
+WARN  (EX3791) : Expression size 31 truncated to fit in target size 30("E:\NghieuLuan\125\THLTN\camera_hdmi\src\video_top.v":428)
+Compiling module 'Video_Frame_Buffer_Top'("E:\NghieuLuan\125\THLTN\camera_hdmi\src\video_frame_buffer\video_frame_buffer.v":3014)
+Compiling module '**'("E:\NghieuLuan\125\THLTN\camera_hdmi\src\video_frame_buffer\video_frame_buffer.v":3013)
+Compiling module 'GW_PLLVR'("E:\NghieuLuan\125\THLTN\camera_hdmi\src\gowin_pllvr\GW_PLLVR.v":8)
+Compiling module 'HyperRAM_Memory_Interface_Top'("E:\NghieuLuan\125\THLTN\camera_hdmi\src\hyperram_memory_interface\hyperram_memory_interface.v":3735)
+Compiling module '**'("E:\NghieuLuan\125\THLTN\camera_hdmi\src\hyperram_memory_interface\hyperram_memory_interface.v":3734)
+WARN  (EX1998) : Net '**' does not have a driver("E:\NghieuLuan\125\THLTN\camera_hdmi\src\hyperram_memory_interface\hyperram_memory_interface.v":3734)
+Compiling module 'syn_gen'("E:\NghieuLuan\125\THLTN\camera_hdmi\src\syn_code\syn_gen.v":8)
+Compiling module 'TMDS_PLLVR'("E:\NghieuLuan\125\THLTN\camera_hdmi\src\gowin_pllvr\TMDS_PLLVR.v":9)
+Compiling module 'DVI_TX_Top'("E:\NghieuLuan\125\THLTN\camera_hdmi\src\dvi_tx\dvi_tx.v":1048)
+Compiling module '**'("E:\NghieuLuan\125\THLTN\camera_hdmi\src\dvi_tx\dvi_tx.v":1047)
+NOTE  (EX0101) : Current top module is "video_top"
+WARN  (EX0211) : The output port "rd_data[10]" of module "~hpram_wd.HyperRAM_Memory_Interface_Top_" has no driver, assigning undriven bits to Z, simulation mismatch possible("E:\NghieuLuan\125\THLTN\camera_hdmi\src\hyperram_memory_interface\hyperram_memory_interface.v":3734)
+WARN  (EX0211) : The output port "rd_data[5]" of module "~hpram_wd.HyperRAM_Memory_Interface_Top_" has no driver, assigning undriven bits to Z, simulation mismatch possible("E:\NghieuLuan\125\THLTN\camera_hdmi\src\hyperram_memory_interface\hyperram_memory_interface.v":3734)
+WARN  (EX0211) : The output port "rd_data[10]" of module "~hpram_lane.HyperRAM_Memory_Interface_Top__Z1" has no driver, assigning undriven bits to Z, simulation mismatch possible("E:\NghieuLuan\125\THLTN\camera_hdmi\src\hyperram_memory_interface\hyperram_memory_interface.v":3734)
+WARN  (EX0211) : The output port "rd_data[5]" of module "~hpram_lane.HyperRAM_Memory_Interface_Top__Z1" has no driver, assigning undriven bits to Z, simulation mismatch possible("E:\NghieuLuan\125\THLTN\camera_hdmi\src\hyperram_memory_interface\hyperram_memory_interface.v":3734)
+WARN  (EX0211) : The output port "addr_d[19]" of module "~hpram_init.HyperRAM_Memory_Interface_Top_" has no driver, assigning undriven bits to Z, simulation mismatch possible("E:\NghieuLuan\125\THLTN\camera_hdmi\src\hyperram_memory_interface\hyperram_memory_interface.v":3734)
+[5%] Running netlist conversion ...
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+[95%] Generate netlist file "E:\NghieuLuan\125\THLTN\camera_hdmi\impl\gwsynthesis\camera_hdmi.vg" completed
+[100%] Generate report file "E:\NghieuLuan\125\THLTN\camera_hdmi\impl\gwsynthesis\camera_hdmi_syn.rpt.html" completed
+GowinSynthesis finish

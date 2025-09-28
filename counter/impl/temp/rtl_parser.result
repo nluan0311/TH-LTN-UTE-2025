@@ -1,0 +1,236 @@
+[
+ {
+  "InstFile" : "C:/Users/HP/Downloads/hdmi_720p/src/clock_rst.v",
+  "InstLine" : 1,
+  "InstName" : "clock_rtc",
+  "ModuleFile" : "C:/Users/HP/Downloads/hdmi_720p/src/clock_rst.v",
+  "ModuleLine" : 1,
+  "ModuleName" : "clock_rtc"
+ },
+ {
+  "InstFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_openldi.v",
+  "InstLine" : 5,
+  "InstName" : "svo_openldi",
+  "ModuleFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_openldi.v",
+  "ModuleLine" : 5,
+  "ModuleName" : "svo_openldi"
+ },
+ {
+  "InstFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_term.v",
+  "InstLine" : 4,
+  "InstName" : "svo_term",
+  "ModuleFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_term.v",
+  "ModuleLine" : 4,
+  "ModuleName" : "svo_term"
+ },
+ {
+  "InstFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_utils.v",
+  "InstLine" : 152,
+  "InstName" : "svo_dim",
+  "ModuleFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_utils.v",
+  "ModuleLine" : 152,
+  "ModuleName" : "svo_dim",
+  "SubInsts" : [
+   {
+    "InstFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_utils.v",
+    "InstLine" : 193,
+    "InstName" : "svo_axis_pipe",
+    "ModuleFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_utils.v",
+    "ModuleLine" : 5,
+    "ModuleName" : "svo_axis_pipe"
+   }
+  ]
+ },
+ {
+  "InstFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_utils.v",
+  "InstLine" : 224,
+  "InstName" : "svo_overlay",
+  "ModuleFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_utils.v",
+  "ModuleLine" : 224,
+  "ModuleName" : "svo_overlay",
+  "SubInsts" : [
+   {
+    "InstFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_utils.v",
+    "InstLine" : 281,
+    "InstName" : "svo_buf_in",
+    "ModuleFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_utils.v",
+    "ModuleLine" : 75,
+    "ModuleName" : "svo_buf",
+    "SubInsts" : [
+     {
+      "InstFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_utils.v",
+      "InstLine" : 119,
+      "InstName" : "svo_axis_pipe",
+      "ModuleFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_utils.v",
+      "ModuleLine" : 5,
+      "ModuleName" : "svo_axis_pipe"
+     }
+    ]
+   },
+   {
+    "InstFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_utils.v",
+    "InstLine" : 295,
+    "InstName" : "svo_buf_over",
+    "ModuleFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_utils.v",
+    "ModuleLine" : 75,
+    "ModuleName" : "svo_buf",
+    "SubInsts" : [
+     {
+      "InstFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_utils.v",
+      "InstLine" : 119,
+      "InstName" : "svo_axis_pipe",
+      "ModuleFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_utils.v",
+      "ModuleLine" : 5,
+      "ModuleName" : "svo_axis_pipe"
+     }
+    ]
+   },
+   {
+    "InstFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_utils.v",
+    "InstLine" : 309,
+    "InstName" : "svo_buf_out",
+    "ModuleFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_utils.v",
+    "ModuleLine" : 75,
+    "ModuleName" : "svo_buf",
+    "SubInsts" : [
+     {
+      "InstFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_utils.v",
+      "InstLine" : 119,
+      "InstName" : "svo_axis_pipe",
+      "ModuleFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_utils.v",
+      "ModuleLine" : 5,
+      "ModuleName" : "svo_axis_pipe"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "InstFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_utils.v",
+  "InstLine" : 333,
+  "InstName" : "svo_rect",
+  "ModuleFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_utils.v",
+  "ModuleLine" : 333,
+  "ModuleName" : "svo_rect"
+ },
+ {
+  "InstFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_vdma.v",
+  "InstLine" : 4,
+  "InstName" : "svo_vdma",
+  "ModuleFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_vdma.v",
+  "ModuleLine" : 4,
+  "ModuleName" : "svo_vdma",
+  "SubInsts" : [
+   {
+    "InstFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_vdma.v",
+    "InstLine" : 236,
+    "InstName" : "fifo",
+    "ModuleFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_vdma.v",
+    "ModuleLine" : 325,
+    "ModuleName" : "svo_vdma_crossclock_fifo"
+   }
+  ]
+ },
+ {
+  "InstFile" : "C:/Users/HP/Downloads/hdmi_720p/src/top.v",
+  "InstLine" : 87,
+  "InstName" : "top",
+  "ModuleFile" : "C:/Users/HP/Downloads/hdmi_720p/src/top.v",
+  "ModuleLine" : 87,
+  "ModuleName" : "top",
+  "SubInsts" : [
+   {
+    "InstFile" : "C:/Users/HP/Downloads/hdmi_720p/src/top.v",
+    "InstLine" : 108,
+    "InstName" : "Gowin_PLLVR_inst",
+    "ModuleFile" : "C:/Users/HP/Downloads/hdmi_720p/src/gowin_pllvr/gowin_pllvr.v",
+    "ModuleLine" : 9,
+    "ModuleName" : "Gowin_PLLVR"
+   },
+   {
+    "InstFile" : "C:/Users/HP/Downloads/hdmi_720p/src/top.v",
+    "InstLine" : 117,
+    "InstName" : "u_div_5",
+    "ModuleFile" : "C:/Users/HP/Downloads/hdmi_720p/src/gowin_clkdiv/gowin_clkdiv.v",
+    "ModuleLine" : 9,
+    "ModuleName" : "Gowin_CLKDIV"
+   },
+   {
+    "InstFile" : "C:/Users/HP/Downloads/hdmi_720p/src/top.v",
+    "InstLine" : 126,
+    "InstName" : "u_Reset_Sync",
+    "ModuleFile" : "C:/Users/HP/Downloads/hdmi_720p/src/top.v",
+    "ModuleLine" : 162,
+    "ModuleName" : "Reset_Sync"
+   },
+   {
+    "InstFile" : "C:/Users/HP/Downloads/hdmi_720p/src/top.v",
+    "InstLine" : 135,
+    "InstName" : "u_btn_counter",
+    "ModuleFile" : "C:/Users/HP/Downloads/hdmi_720p/src/top.v",
+    "ModuleLine" : 2,
+    "ModuleName" : "btn_counter"
+   },
+   {
+    "InstFile" : "C:/Users/HP/Downloads/hdmi_720p/src/top.v",
+    "InstLine" : 145,
+    "InstName" : "svo_hdmi_inst",
+    "ModuleFile" : "C:/Users/HP/Downloads/hdmi_720p/src/svo_hdmi.v",
+    "ModuleLine" : 5,
+    "ModuleName" : "svo_hdmi",
+    "SubInsts" : [
+     {
+      "InstFile" : "C:/Users/HP/Downloads/hdmi_720p/src/svo_hdmi.v",
+      "InstLine" : 58,
+      "InstName" : "svo_tcard",
+      "ModuleFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_tcard.v",
+      "ModuleLine" : 4,
+      "ModuleName" : "svo_tcard",
+      "SubInsts" : [
+       {
+        "InstFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_tcard.v",
+        "InstLine" : 35,
+        "InstName" : "font_inst",
+        "ModuleFile" : "C:/Users/HP/Downloads/hdmi_720p/src/font_rom.v",
+        "ModuleLine" : 1,
+        "ModuleName" : "font_rom"
+       }
+      ]
+     },
+     {
+      "InstFile" : "C:/Users/HP/Downloads/hdmi_720p/src/svo_hdmi.v",
+      "InstLine" : 68,
+      "InstName" : "svo_enc",
+      "ModuleFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_enc.v",
+      "ModuleLine" : 4,
+      "ModuleName" : "svo_enc"
+     },
+     {
+      "InstFile" : "C:/Users/HP/Downloads/hdmi_720p/src/svo_hdmi.v",
+      "InstLine" : 85,
+      "InstName" : "svo_tmds_0",
+      "ModuleFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_tmds.v",
+      "ModuleLine" : 4,
+      "ModuleName" : "svo_tmds"
+     },
+     {
+      "InstFile" : "C:/Users/HP/Downloads/hdmi_720p/src/svo_hdmi.v",
+      "InstLine" : 95,
+      "InstName" : "svo_tmds_1",
+      "ModuleFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_tmds.v",
+      "ModuleLine" : 4,
+      "ModuleName" : "svo_tmds"
+     },
+     {
+      "InstFile" : "C:/Users/HP/Downloads/hdmi_720p/src/svo_hdmi.v",
+      "InstLine" : 105,
+      "InstName" : "svo_tmds_2",
+      "ModuleFile" : "C:/Users/HP/Downloads/hdmi_720p/src/hdmi/svo_tmds.v",
+      "ModuleLine" : 4,
+      "ModuleName" : "svo_tmds"
+     }
+    ]
+   }
+  ]
+ }
+]

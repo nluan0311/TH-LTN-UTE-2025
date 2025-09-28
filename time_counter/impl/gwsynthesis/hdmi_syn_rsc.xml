@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="top" T_Register="243(0)" T_Alu="95(0)" T_Lut="493(0)">
+ <SubModule name="Gowin_PLLVR_inst"/>
+ <SubModule name="u_div_5"/>
+ <SubModule name="u_Reset_Sync" Register="4" Alu="4" Lut="2" T_Register="4(4)" T_Alu="4(4)" T_Lut="2(2)"/>
+ <SubModule name="svo_hdmi_inst" Register="4" Lut="1" T_Register="239(4)" T_Alu="91(0)" T_Lut="491(1)">
+  <SubModule name="svo_tcard" Register="33" Lut="90" T_Register="76(33)" T_Alu="25(0)" T_Lut="257(90)">
+   <SubModule name="rtc_inst" Register="43" Alu="25" Lut="37" T_Register="43(43)" T_Alu="25(25)" T_Lut="37(37)"/>
+   <SubModule name="font_inst" Lut="130" T_Lut="130(130)"/>
+  </SubModule>
+  <SubModule name="svo_enc" Register="102" Alu="6" Lut="138" T_Register="102(102)" T_Alu="6(6)" T_Lut="138(138)"/>
+  <SubModule name="svo_tmds_0" Register="19" Alu="20" Lut="32" T_Register="19(19)" T_Alu="20(20)" T_Lut="32(32)"/>
+  <SubModule name="svo_tmds_1" Register="19" Alu="20" Lut="29" T_Register="19(19)" T_Alu="20(20)" T_Lut="29(29)"/>
+  <SubModule name="svo_tmds_2" Register="19" Alu="20" Lut="34" T_Register="19(19)" T_Alu="20(20)" T_Lut="34(34)"/>
+ </SubModule>
+</Module>
