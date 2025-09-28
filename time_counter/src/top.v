@@ -1,4 +1,23 @@
-// Module top
+/*============================================================================
+    Project: Trình điều khiển hiển thị đếm thời gian HDMI trên FPGA Gowin
+    Module: clock_rtc (Real-Time Clock)
+    Author: Luan Tran Nghieu
+    Date: 28/09/2025
+Description:
+    Module này thực hiện chức năng của một đồng hồ thời gian thực (RTC).
+Nó nhận một xung clock đầu vào (giả định là 50MHz) và tạo ra các
+tín hiệu thời gian gồm giây, phút và giờ ở định dạng 24 giờ.
+    Logic hoạt động:
+    1. Một bộ đếm 26-bit (`counter`) được sử dụng để đếm số chu kỳ clock.
+    2. Khi bộ đếm đạt đến 50,000,000 (tương đương 1 giây với clock 50MHz),
+   nó sẽ tự reset và tăng giá trị của giây (`sec`) lên 1.
+    3. Khi `sec` đạt 59, nó sẽ reset về 0 và tăng `min` lên 1.
+    4. Khi `min` đạt 59, nó sẽ reset về 0 và tăng `hour` lên 1.
+    5. Khi `hour` đạt 23, nó sẽ reset về 0.
+    Tín hiệu `resetn` dùng để khởi tạo lại toàn bộ giá trị về 0.
+//============================================================================*/
+
+
 module top(
     input clk,
     input resetn,

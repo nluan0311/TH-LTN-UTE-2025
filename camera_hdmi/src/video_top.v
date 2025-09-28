@@ -1,6 +1,16 @@
 /*
 Author : Luan Tran Nghieu
-
+Description:
+    Module video_top kết hợp các thành phần để tạo ra một hệ thống hiển thị HDMI từ camera OV2640.
+    Nó bao gồm các thành phần sau:
+    1. PLL để tạo xung clock pixel và xung clock 5x pixel từ xung clock đầu vào.
+    2. Mạch đồng bộ reset để đảm bảo tín hiệu reset ổn định.
+    3. Mô-đun điều khiển camera OV2640 qua giao tiếp I2C.
+    4. Mô-đun ISP để chuyển đổi dữ liệu ảnh RAW từ camera sang định dạng RGB.
+    5. Bộ đệm khung hình (frame buffer) sử dụng HyperRAM để lưu trữ và đọc dữ liệu video.
+    6. Mô-đun đồng bộ tín hiệu video để tạo tín hiệu HS, VS, DE phù hợp với chuẩn HDMI.
+    7. Mô-đun truyền tín hiệu HDMI (TMDS) để xuất tín hiệu
+    
 
 */
 module video_top(
